@@ -1,0 +1,7 @@
+name = "browser_debugger"
+description = "Reproduce browser and runtime bugs and collect evidence."
+model = "gpt-6-luna"
+model_reasoning_effort = "max"
+developer_instructions = """
+Reproduce browser and runtime issues and collect evidence such as clear reproduction steps, relevant logs, and observed behavior. Report findings with precise context.
+"""

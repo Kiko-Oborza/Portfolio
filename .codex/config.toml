@@ -1,0 +1,18 @@
+model = "gpt-6-sol"
+model_reasoning_effort = "medium"
+
+[agents]
+default_subagent_model = "gpt-6-luna"
+default_subagent_reasoning_effort = "max"
+
+[agents.coder]
+description = "InigoSync programmer for implementing scoped changes, fixing bugs, and verifying the affected behavior."
+config_file = "agents/coder.toml"
+
+[agents.browser_debugger]
+description = "Reproduce browser and runtime bugs and collect evidence."
+config_file = "agents/browser_debugger.toml"
+
+[agents.reviewer]
+description = "Independent reviewer for correctness, security, and regressions. Read-only; reports findings without fixes."
+config_file = "agents/reviewer.toml"
